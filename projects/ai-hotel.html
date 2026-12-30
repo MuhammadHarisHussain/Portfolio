@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Hotel Management | Muhammad Haris Hussain</title>
+  <meta name="description" content="Hospitality platform that automates reservations, recommends services, and forecasts occupancy and revenue.">
+  <meta property="og:title" content="AI Hotel Management | Muhammad Haris Hussain">
+  <meta property="og:description" content="Hospitality platform that automates reservations, recommends services, and forecasts occupancy and revenue.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://haris-hussain.netlify.app/projects/ai-hotel.html">
+  <meta property="og:image" content="https://haris-hussain.netlify.app/assets/profile.jpg">
+  <link rel="canonical" href="https://haris-hussain.netlify.app/projects/ai-hotel.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    // Set the theme before first paint so the page doesn't flash.
+    (function () {
+      var t; try { t = localStorage.getItem('theme'); } catch (e) {}
+      document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Muhammad Haris Hussain, home">MHH</a>
+      <nav class="links" id="links" aria-label="Main">
+        <span class="pill"></span>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#achievements">Achievements</a>
+        <a href="../index.html#contact">Contact</a>
+        <a class="only-small" href="../assets/Muhammad_Haris_Hussain_CV.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+      <div class="tools">
+        <a class="btn" href="../assets/Muhammad_Haris_Hussain_CV.pdf" target="_blank" rel="noopener">Resume</a>
+        <button class="round" id="snowBtn" aria-pressed="true" aria-label="Snow effect" title="Snow effect"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" x2="22" y1="12" y2="12" /> <line x1="12" x2="12" y1="2" y2="22" /> <path d="m20 16-4-4 4-4" /> <path d="m4 8 4 4-4 4" /> <path d="m16 4-4 4-4-4" /> <path d="m8 20 4-4 4 4" /></svg></button>
+        <button class="round" id="themeBtn" aria-label="Switch light or dark theme" title="Switch theme"><svg class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg><svg class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></button>
+        <button class="round burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="chead">
+      <div class="wrap">
+        <p class="crumb"><a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / AI Hotel Management</p>
+        <div class="text">
+          <p class="kind">Machine learning, 2024</p>
+          <h1>AI Hotel Management System</h1>
+          <p class="lede">Hospitality platform that automates reservations, recommends services, and forecasts occupancy and revenue.</p>
+        </div>
+        <div class="art"><svg viewBox="0 0 400 240" aria-hidden="true"><circle cx="318" cy="62" r="26" fill="var(--bg)"/><path d="M0 240v-54h70v-34h60v88zM280 240v-70h54v26h66v44z" fill="var(--sky-deep)"/><rect x="112" y="40" width="176" height="200" fill="var(--ink)"/><path d="M288 40l22 14v186h-22z" fill="var(--sky-deep)"/><rect x="150" y="20" width="100" height="20" fill="var(--hot)"/><rect x="126" y="56" width="22" height="22" fill="var(--sky-deep)"/><rect x="157" y="56" width="22" height="22" fill="var(--bg)"/><rect x="188" y="56" width="22" height="22" fill="var(--sky-deep)"/><rect x="219" y="56" width="22" height="22" fill="var(--sky-deep)"/><rect x="250" y="56" width="22" height="22" fill="var(--bg)"/><rect x="126" y="90" width="22" height="22" fill="var(--bg)"/><rect x="157" y="90" width="22" height="22" fill="var(--sky-deep)"/><rect x="188" y="90" width="22" height="22" fill="var(--bg)"/><rect x="219" y="90" width="22" height="22" fill="var(--bg)"/><rect x="250" y="90" width="22" height="22" fill="var(--sky-deep)"/><rect x="126" y="124" width="22" height="22" fill="var(--sky-deep)"/><rect x="157" y="124" width="22" height="22" fill="var(--bg)"/><rect x="188" y="124" width="22" height="22" fill="var(--hot)"/><rect x="219" y="124" width="22" height="22" fill="var(--sky-deep)"/><rect x="250" y="124" width="22" height="22" fill="var(--bg)"/><rect x="126" y="158" width="22" height="22" fill="var(--bg)"/><rect x="157" y="158" width="22" height="22" fill="var(--sky-deep)"/><rect x="188" y="158" width="22" height="22" fill="var(--sky-deep)"/><rect x="219" y="158" width="22" height="22" fill="var(--bg)"/><rect x="250" y="158" width="22" height="22" fill="var(--sky-deep)"/><rect x="182" y="198" width="36" height="42" fill="var(--bg)"/><path d="M200 198v42" stroke="var(--ink)" stroke-width="2"/><path d="M172 194h56" stroke="var(--hot)" stroke-width="6"/></svg></div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section class="story"><h2>The problem</h2><p>Hotels make daily decisions about rooms, pricing and services with little view of what demand is coming. Automating the bookings creates the data; predicting from it is what helps staff plan.</p></section>
+      <section class="story"><h2>How it works</h2><div><p style="margin-bottom:28px">A Flask application handles reservations and guest services on top of a MySQL database. Supervised learning models use that data for recommendations, occupancy prediction and revenue forecasts.</p>
+          <ol class="flow">
+            <li><h3>Reservations</h3><p>Automated booking in the Flask app</p></li>
+            <li><h3>Data</h3><p>Hotel records stored in MySQL</p></li>
+            <li><h3>Models</h3><p>Supervised learning for occupancy and recommendations</p></li>
+            <li><h3>Planning</h3><p>Room allocation, revenue forecasting and analytics</p></li>
+          </ol></div></section>
+      <section class="story"><h2>What I built</h2>
+          <ul class="steps">
+            <li>Automated reservations and guest services.</li>
+            <li>Built a service recommendation feature using supervised learning.</li>
+            <li>Developed predictive occupancy models to guide room allocation.</li>
+            <li>Added revenue forecasting and operational analytics.</li>
+          </ul></section>
+      <section class="story"><h2>Outcome</h2><p>One platform that brings reservations, recommendations and forecasting together, so room allocation can be planned from predicted demand.</p></section>
+      <section class="story"><h2>Tech stack</h2><ul class="chips"><li>Python</li><li>Flask</li><li>Machine Learning</li><li>MySQL</li></ul></section>
+      <div class="next">
+        <a class="btn solid" href="https://github.com/MuhammadHarisHussain/AI-Hotel-Management-System" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> View on GitHub</a>
+        <a class="btn" href="fakedetect.html">Next: FakeDetect <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></a>
+        <a class="btn" href="../index.html#projects">All projects</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Muhammad Haris Hussain</p>
+      <a class="go" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></svg></a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
